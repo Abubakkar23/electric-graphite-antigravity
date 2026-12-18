@@ -1,0 +1,203 @@
+{
+    "workbench.colorTheme": "Default Dark Modern",
+    "workbench.colorCustomizations": {
+        "editor.background": "#0f1114",
+        "editor.foreground": "#e8ecf1",
+        "editorLineNumber.foreground": "#5d6775",
+        "editorLineNumber.activeForeground": "#e8ecf1",
+        "editor.lineHighlightBackground": "#161a1f",
+        "editor.selectionBackground": "#2a4a8a99",
+        "editorCursor.foreground": "#4c8dff",
+        "editorGroupHeader.tabsBackground": "#14171b",
+        "tab.activeBackground": "#0f1114",
+        "tab.inactiveBackground": "#14171b",
+        "tab.activeForeground": "#e8ecf1",
+        "tab.inactiveForeground": "#8e98a6",
+        "tab.activeBorderTop": "#4c8dff",
+        "tab.border": "#232930",
+        "activityBar.background": "#14171b",
+        "activityBar.foreground": "#e8ecf1",
+        "activityBar.inactiveForeground": "#8e98a6",
+        "activityBar.border": "#232930",
+        "activityBarBadge.background": "#4c8dff",
+        "sideBar.background": "#14171b",
+        "sideBar.foreground": "#8e98a6",
+        "sideBar.border": "#232930",
+        "sideBarTitle.foreground": "#8e98a6",
+        "list.activeSelectionBackground": "#1e2329",
+        "list.activeSelectionForeground": "#e8ecf1",
+        "list.hoverBackground": "#191d23",
+        "list.inactiveSelectionBackground": "#1e2329",
+        "panel.background": "#14171b",
+        "panel.border": "#232930",
+        "panelTitle.activeBorder": "#4c8dff",
+        "panelTitle.activeForeground": "#e8ecf1",
+        "panelTitle.inactiveForeground": "#8e98a6",
+        "terminal.background": "#14171b",
+        "terminal.foreground": "#e8ecf1",
+        "terminalCursor.foreground": "#4c8dff",
+        "terminal.ansiGreen": "#7ee0c3",
+        "terminal.ansiBlue": "#4c8dff",
+        "terminal.ansiMagenta": "#9b82ff",
+        "terminal.ansiCyan": "#6fd3e8",
+        "terminal.ansiYellow": "#ffd37a",
+        "terminal.ansiRed": "#ff6b7a",
+        "statusBar.background": "#2f6fe4",
+        "statusBar.foreground": "#ffffff",
+        "statusBar.noFolderBackground": "#2f6fe4",
+        "statusBar.debuggingBackground": "#9b82ff",
+        "titleBar.activeBackground": "#14171b",
+        "titleBar.activeForeground": "#e8ecf1",
+        "titleBar.inactiveBackground": "#14171b",
+        "titleBar.border": "#232930",
+        "editorGroup.border": "#232930",
+        "focusBorder": "#4c8dff",
+        "button.background": "#4c8dff",
+        "button.foreground": "#ffffff",
+        "input.background": "#0f1114",
+        "input.border": "#232930",
+        "badge.background": "#4c8dff",
+        "badge.foreground": "#ffffff",
+        "scrollbarSlider.background": "#2a313a88",
+        "scrollbarSlider.hoverBackground": "#38414d99",
+        "widget.border": "#232930",
+        "editorWidget.background": "#14171b",
+        "editorSuggestWidget.background": "#14171b",
+        "menu.background": "#14171b",
+        "tab.selectedBackground": "#0f1114",
+        "tab.selectedForeground": "#e8ecf1",
+        "tab.selectedBorderTop": "#4c8dff",
+        "tab.hoverBackground": "#191d23",
+        "breadcrumb.foreground": "#8e98a6",
+        "breadcrumb.focusForeground": "#e8ecf1",
+        "breadcrumb.activeSelectionForeground": "#e8ecf1",
+        "editorStickyScroll.background": "#14171b",
+        "editorStickyScrollHover.background": "#1e2329",
+        "sideBarSectionHeader.background": "#14171b",
+        "sideBarSectionHeader.border": "#232930",
+        "activityBar.activeBackground": "#00000000",
+        "statusBarItem.hoverBackground": "#ffffff22"
+    },
+    "editor.tokenColorCustomizations": {
+        "textMateRules": [
+            {
+                "scope": [
+                    "comment",
+                    "punctuation.definition.comment"
+                ],
+                "settings": {
+                    "foreground": "#7d8795",
+                    "fontStyle": "italic"
+                }
+            },
+            {
+                "scope": [
+                    "keyword",
+                    "storage",
+                    "storage.type",
+                    "keyword.control"
+                ],
+                "settings": {
+                    "foreground": "#9b82ff"
+                }
+            },
+            {
+                "scope": [
+                    "string",
+                    "string.quoted"
+                ],
+                "settings": {
+                    "foreground": "#7ee0c3"
+                }
+            },
+            {
+                "scope": [
+                    "entity.name.function",
+                    "support.function",
+                    "meta.function-call"
+                ],
+                "settings": {
+                    "foreground": "#6aa3ff"
+                }
+            },
+            {
+                "scope": [
+                    "constant.numeric",
+                    "constant.language"
+                ],
+                "settings": {
+                    "foreground": "#ffb86b"
+                }
+            },
+            {
+                "scope": [
+                    "entity.name.type",
+                    "entity.name.class",
+                    "support.class"
+                ],
+                "settings": {
+                    "foreground": "#ffd37a"
+                }
+            },
+            {
+                "scope": [
+                    "variable.parameter"
+                ],
+                "settings": {
+                    "foreground": "#cfd6e0"
+                }
+            }
+        ]
+    },
+    "editor.fontFamily": "'JetBrains Mono', 'Cascadia Code', Consolas, monospace",
+    "terminal.integrated.fontFamily": "'JetBrains Mono', 'Cascadia Mono', Consolas, monospace",
+    "editor.fontSize": 14,
+    "editor.lineHeight": 1.6,
+    "editor.minimap.enabled": false,
+    "editor.cursorBlinking": "smooth",
+    "editor.cursorSmoothCaretAnimation": "on",
+    "editor.guides.bracketPairs": true,
+    "workbench.tree.indent": 14,
+    "terminal.integrated.defaultProfile.windows": "Command Prompt (.venv)",
+    "breadcrumbs.enabled": true,
+    "breadcrumbs.icons": false,
+    "editor.stickyScroll.enabled": true,
+    "editor.stickyScroll.maxLineCount": 3,
+    "editor.smoothScrolling": true,
+    "terminal.integrated.smoothScrolling": true,
+    "editor.bracketPairColorization.enabled": true,
+    "workbench.tree.renderIndentGuides": "always",
+    "explorer.compactFolders": true,
+    "window.commandCenter": true,
+    "workbench.editor.wrapTabs": false,
+    "terminal.integrated.profiles.windows": {
+        "Command Prompt (.venv)": {
+            "path": "C:\\Windows\\System32\\cmd.exe",
+            "args": [
+                "/k",
+                "if exist .venv\\Scripts\\activate.bat call .venv\\Scripts\\activate.bat"
+            ]
+        }
+    },
+    "custom-ui-style.stylesheet": {
+        ".part.activitybar .action-item": "border-radius: 12px !important; margin: 2px 6px !important;",
+        ".part.activitybar .action-item.checked": "background-color: #26303f !important; box-shadow: inset 0 0 0 1px #34415a !important;",
+        ".part.activitybar .action-item .active-item-indicator": "display: none !important;",
+        ".part.activitybar .action-item:hover": "background-color: #191d23 !important;",
+        ".part.editor .tabs-container > .tab": "border-radius: 10px 10px 0 0 !important; margin: 4px 2px 0 2px !important; overflow: hidden !important;",
+        ".part.editor .tabs-container > .tab.active": "background-color: #0f1114 !important;",
+        ".explorer-folders-view .monaco-list-row": "clip-path: inset(1px 6px 1px 6px round 9px);",
+        ".explorer-folders-view .monaco-list-row.selected, .explorer-folders-view .monaco-list-row.focused": "background-color: #1e2329 !important; background-image: linear-gradient(90deg, transparent 6px, #4c8dff 6px, #4c8dff 9px, transparent 9px) !important;",
+        ".explorer-folders-view .monaco-list-row:hover": "background-color: #191d23 !important;",
+        ".explorer-folders-view .monaco-tl-indent .indent-guide": "opacity: .6;",
+        ".part.sidebar .pane-header": "letter-spacing: .08em !important; font-size: 11px !important; text-transform: uppercase !important;",
+        ".part.sidebar .title-label h2": "letter-spacing: .1em !important; font-size: 11px !important;",
+        ".part.activitybar .action-item.checked .action-label": "color: #6aa3ff !important;",
+        ".split-view-view:has(> .pane > .pane-header[aria-label*=\"Outline\"])": "display: none !important;",
+        ".split-view-view:has(> .pane > .pane-header[aria-label*=\"Timeline\"])": "display: none !important;",
+        ".part.editor .tabs-container > .tab.active .tab-label": "color: #ffffff !important; font-weight: 500 !important;",
+        ".part.editor .tabs-container > .tab:not(.active)": "opacity: .85; transition: background-color .15s;",
+        ".explorer-folders-view .monaco-list-row .monaco-icon-label": "padding-left: 2px;"
+    },
+    "custom-ui-style.watch": true
+}

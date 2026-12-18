@@ -1,0 +1,38 @@
+# Electric Graphite for Antigravity IDE
+
+A calm, modern dark theme for the Antigravity IDE: charcoal panels, electric-blue accents, rounded tabs, a pill-style activity bar and explorer, and a cleaner sidebar.
+
+## What you get
+- Graphite colour palette for the editor, sidebar, tabs, terminal and status bar
+- Code colours: violet keywords, mint strings, blue functions, amber numbers
+- Rounded tabs, activity-bar pills and explorer rows (via the Custom UI Style extension)
+- Outline and Timeline sections hidden, indent guides, sticky scroll, breadcrumbs, smooth scrolling
+- JetBrains Mono as the code font (falls back to Cascadia Code or Consolas if not installed)
+- A terminal profile that opens Command Prompt and activates `.venv` when the folder has one
+
+## Install (Windows)
+1. Download or clone this repository.
+2. Double-click `APPLY_Antigravity_Theme.bat`. It backs up your current settings first, then applies the theme.
+3. In Antigravity press `Ctrl+Shift+P`, run **Custom UI Style: Reload** and accept the restart.
+   Antigravity may show a "corrupt installation" notice afterwards. That is expected with this extension; choose "Don't show again".
+4. Optional: install the [JetBrains Mono](https://www.jetbrains.com/lp/mono/) font and restart Antigravity.
+
+Requires Python on your PATH (the apply script is a few lines of Python).
+
+## Undo
+Double-click `ROLLBACK_Antigravity_Theme.bat` to restore the settings saved before you applied the theme.
+To remove the rounded-UI patch completely, also run **Custom UI Style: Rollback** from the Command Palette.
+
+## Notes and limits
+- Tested only on Windows with Antigravity IDE 1.107. The scripts use the Windows settings path `%APPDATA%\Antigravity IDE\User\settings.json`.
+- On macOS or Linux, copy the keys from `electric_graphite.json` into your own `settings.json` by hand.
+- The rounded look is injected CSS. It targets standard VS Code element names, so an Antigravity update may change or break parts of it.
+- The apply script keeps one backup (`settings.json.bak-before-graphite`) and does not overwrite it while the theme is on.
+- Applying the theme also sets your default Windows terminal profile and editor font, line height and minimap. Edit `electric_graphite.json` before applying if you want to keep yours.
+
+## Credits
+- [Custom UI Style](https://open-vsx.org/extension/subframe7536/custom-ui-style) by subframe7536 does the CSS injection.
+- [JetBrains Mono](https://www.jetbrains.com/lp/mono/) by JetBrains, under the SIL Open Font License.
+
+## License
+MIT. See `LICENSE`.
