@@ -193,10 +193,10 @@
             "path": "C:\\Windows\\System32\\cmd.exe",
             "args": [
                 "/k",
-                "if exist .venv\\Scripts\\activate.bat call .venv\\Scripts\\activate.bat & set PROMPT=$E[A(.venv)$S$E[38;2;126;224;195m$P:$E[0m$S"
+                "if exist .venv\\Scripts\\activate.bat call .venv\\Scripts\\activate.bat & set PROMPT=$E[A$E[0m(.venv)$S$E[38;2;126;224;195m$P:$E[0m$S$E[38;2;106;163;255m"
             ],
             "env": {
-                "PROMPT": "$E[A$E[38;2;126;224;195m$P:$E[0m$S"
+                "PROMPT": "$E[A$E[0m$E[38;2;126;224;195m$P:$E[0m$S$E[38;2;106;163;255m"
             }
         }
     },

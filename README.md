@@ -11,6 +11,7 @@ A calm, modern dark theme for the Antigravity IDE: charcoal panels, electric-blu
 - A themed terminal: full 16-colour palette, thin blue cursor, pill-style panel tabs
 - A **Command Prompt (.venv)** terminal profile: it activates `.venv` when the folder has one, and shows a compact prompt
   `(.venv) path: ` with no blank line above the first prompt or between commands
+- What you type in the terminal is soft blue. Plain text printed by commands is blue too; programs that set their own colours keep them
 
 ## Install (Windows)
 1. Download or clone this repository.
@@ -33,6 +34,7 @@ To remove the rounded-UI patch completely, also run **Custom UI Style: Rollback*
 - Applying the theme also changes your default Windows terminal profile and editor font, line height and minimap. Edit `electric_graphite.json` before applying if you want to keep yours.
 - To avoid double activation, it turns off the Python extension's terminal auto-activation (`python.terminal.activateEnvironment` and `python-envs.terminal.autoActivationType`). It also turns off terminal sticky scroll, shell integration and persistent terminal sessions.
 - The terminal prompt moves the cursor up one row before each prompt, so command output sits directly under the command. If you want the usual blank line between commands back, delete the `$E[A` part of the `PROMPT` values in `electric_graphite.json`.
+- To keep typed text white, delete the last `$E[38;2;106;163;255m` colour code from the `PROMPT` values in `electric_graphite.json`.
 - The terminal profile only exists for Windows Command Prompt. It does not affect PowerShell or Git Bash terminals.
 
 ## Credits
