@@ -8,7 +8,9 @@ A calm, modern dark theme for the Antigravity IDE: charcoal panels, electric-blu
 - Rounded tabs, activity-bar pills and explorer rows (via the Custom UI Style extension)
 - Outline and Timeline sections hidden, indent guides, sticky scroll, breadcrumbs, smooth scrolling
 - JetBrains Mono as the code font (falls back to Cascadia Code or Consolas if not installed)
-- A terminal profile that opens Command Prompt and activates `.venv` when the folder has one
+- A themed terminal: full 16-colour palette, thin blue cursor, pill-style panel tabs
+- A **Command Prompt (.venv)** terminal profile: it activates `.venv` when the folder has one, and shows a compact prompt
+  `(.venv) path: ` with no blank line above the first prompt or between commands
 
 ## Install (Windows)
 1. Download or clone this repository.
@@ -28,7 +30,10 @@ To remove the rounded-UI patch completely, also run **Custom UI Style: Rollback*
 - On macOS or Linux, copy the keys from `electric_graphite.json` into your own `settings.json` by hand.
 - The rounded look is injected CSS. It targets standard VS Code element names, so an Antigravity update may change or break parts of it.
 - The apply script keeps one backup (`settings.json.bak-before-graphite`) and does not overwrite it while the theme is on.
-- Applying the theme also sets your default Windows terminal profile and editor font, line height and minimap. Edit `electric_graphite.json` before applying if you want to keep yours.
+- Applying the theme also changes your default Windows terminal profile and editor font, line height and minimap. Edit `electric_graphite.json` before applying if you want to keep yours.
+- To avoid double activation, it turns off the Python extension's terminal auto-activation (`python.terminal.activateEnvironment` and `python-envs.terminal.autoActivationType`). It also turns off terminal sticky scroll, shell integration and persistent terminal sessions.
+- The terminal prompt moves the cursor up one row before each prompt, so command output sits directly under the command. If you want the usual blank line between commands back, delete the `$E[A` part of the `PROMPT` values in `electric_graphite.json`.
+- The terminal profile only exists for Windows Command Prompt. It does not affect PowerShell or Git Bash terminals.
 
 ## Credits
 - [Custom UI Style](https://open-vsx.org/extension/subframe7536/custom-ui-style) by subframe7536 does the CSS injection.

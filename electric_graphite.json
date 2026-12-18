@@ -76,7 +76,25 @@
         "sideBarSectionHeader.background": "#14171b",
         "sideBarSectionHeader.border": "#232930",
         "activityBar.activeBackground": "#00000000",
-        "statusBarItem.hoverBackground": "#ffffff22"
+        "statusBarItem.hoverBackground": "#ffffff22",
+        "terminal.selectionBackground": "#2a4a8a99",
+        "terminalCursor.background": "#14171b",
+        "terminal.ansiBlack": "#1e2329",
+        "terminal.ansiBrightBlack": "#5d6775",
+        "terminal.ansiBrightRed": "#ff8f9b",
+        "terminal.ansiBrightGreen": "#a6f0d9",
+        "terminal.ansiBrightYellow": "#ffe3a3",
+        "terminal.ansiBrightBlue": "#6aa3ff",
+        "terminal.ansiBrightMagenta": "#b8a5ff",
+        "terminal.ansiBrightCyan": "#9be6f5",
+        "terminal.ansiWhite": "#cfd6e0",
+        "terminal.ansiBrightWhite": "#ffffff",
+        "terminalCommandDecoration.successBackground": "#7ee0c3",
+        "terminalCommandDecoration.errorBackground": "#ff6b7a",
+        "terminalCommandDecoration.defaultBackground": "#5d6775",
+        "terminal.tab.activeBorder": "#4c8dff",
+        "terminal.findMatchBackground": "#4c8dff66",
+        "terminal.border": "#232930"
     },
     "editor.tokenColorCustomizations": {
         "textMateRules": [
@@ -175,8 +193,11 @@
             "path": "C:\\Windows\\System32\\cmd.exe",
             "args": [
                 "/k",
-                "if exist .venv\\Scripts\\activate.bat call .venv\\Scripts\\activate.bat"
-            ]
+                "if exist .venv\\Scripts\\activate.bat call .venv\\Scripts\\activate.bat & set PROMPT=$E[A(.venv)$S$E[38;2;126;224;195m$P:$E[0m$S"
+            ],
+            "env": {
+                "PROMPT": "$E[A$E[38;2;126;224;195m$P:$E[0m$S"
+            }
         }
     },
     "custom-ui-style.stylesheet": {
@@ -197,7 +218,27 @@
         ".split-view-view:has(> .pane > .pane-header[aria-label*=\"Timeline\"])": "display: none !important;",
         ".part.editor .tabs-container > .tab.active .tab-label": "color: #ffffff !important; font-weight: 500 !important;",
         ".part.editor .tabs-container > .tab:not(.active)": "opacity: .85; transition: background-color .15s;",
-        ".explorer-folders-view .monaco-list-row .monaco-icon-label": "padding-left: 2px;"
+        ".explorer-folders-view .monaco-list-row .monaco-icon-label": "padding-left: 2px;",
+        ".part.panel .composite-bar .action-item.checked .action-label": "background-color: #1e2329 !important; border-radius: 8px !important; padding: 3px 10px !important; border-bottom-color: transparent !important;",
+        ".part.panel .composite-bar .action-item .action-label": "border-radius: 8px !important; padding: 3px 10px !important;",
+        ".part.panel .composite-bar .action-item:hover .action-label": "background-color: #191d23 !important;",
+        ".terminal-outer-container": "padding: 0 4px 0 14px !important;",
+        ".terminal-tabs-entry": "border-radius: 8px !important; margin: 2px 4px !important;"
     },
-    "custom-ui-style.watch": true
+    "custom-ui-style.watch": true,
+    "terminal.integrated.cursorStyle": "line",
+    "terminal.integrated.cursorBlinking": true,
+    "terminal.integrated.cursorWidth": 2,
+    "terminal.integrated.fontSize": 13,
+    "terminal.integrated.lineHeight": 1.35,
+    "terminal.integrated.minimumContrastRatio": 4.5,
+    "terminal.integrated.drawBoldTextInBrightColors": false,
+    "terminal.integrated.scrollback": 5000,
+    "python.terminal.activateEnvironment": false,
+    "terminal.integrated.stickyScroll.enabled": false,
+    "terminal.integrated.initialHint": false,
+    "terminal.integrated.enablePersistentSessions": false,
+    "terminal.integrated.shellIntegration.enabled": false,
+    "python-envs.terminal.autoActivationType": "off",
+    "python-envs.terminal.showActivateButton": false
 }
