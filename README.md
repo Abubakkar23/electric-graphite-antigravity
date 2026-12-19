@@ -1,6 +1,6 @@
-# Electric Graphite for Antigravity IDE
+# Electric Graphite for Antigravity IDE and VS Code
 
-A calm, modern dark theme for the Antigravity IDE: charcoal panels, electric-blue accents, rounded tabs, a pill-style activity bar and explorer, and a cleaner sidebar.
+A calm, modern dark theme for the Antigravity IDE and VS Code: charcoal panels, electric-blue accents, rounded tabs, a pill-style activity bar and explorer, and a cleaner sidebar.
 
 ## What you get
 - Graphite colour palette for the editor, sidebar, tabs, terminal and status bar
@@ -15,22 +15,25 @@ A calm, modern dark theme for the Antigravity IDE: charcoal panels, electric-blu
 
 ## Install (Windows)
 1. Download or clone this repository.
-2. Double-click `APPLY_Antigravity_Theme.bat`. It backs up your current settings first, then applies the theme.
-3. In Antigravity press `Ctrl+Shift+P`, run **Custom UI Style: Reload** and accept the restart.
-   Antigravity may show a "corrupt installation" notice afterwards. That is expected with this extension; choose "Don't show again".
-4. Optional: install the [JetBrains Mono](https://www.jetbrains.com/lp/mono/) font and restart Antigravity.
+2. Double-click `Theme.bat`. Choose your IDE (**1** Antigravity IDE, **2** VS Code), then **1** to apply.
+   It backs up your current settings, installs the Custom UI Style extension and applies the theme.
+3. In the IDE press `Ctrl+Shift+P`, run **Custom UI Style: Reload** and accept the restart.
+   The IDE may show a "corrupt installation" notice afterwards. That is expected with this extension; choose "Don't show again".
+4. Optional: install the [JetBrains Mono](https://www.jetbrains.com/lp/mono/) font and restart the IDE.
 
-Requires Python on your PATH (the apply script is a few lines of Python).
+Requires Python 3 on your PATH.
 
 ## Undo
-Double-click `ROLLBACK_Antigravity_Theme.bat` to restore the settings saved before you applied the theme.
+Double-click `Theme.bat`, choose the same IDE, then **2** to roll back. It restores the settings you had before applying.
 To remove the rounded-UI patch completely, also run **Custom UI Style: Rollback** from the Command Palette.
 
 ## Notes and limits
-- Tested only on Windows with Antigravity IDE 1.107. The scripts use the Windows settings path `%APPDATA%\Antigravity IDE\User\settings.json`.
+- Windows only. The look has been checked in Antigravity IDE 1.107. VS Code support is new: applying and rolling back the settings is tested, but the appearance there has not been checked.
+- Your settings file is rewritten when you apply, so comments in it are removed. Rollback restores the original file, comments included.
+- Settings you change after applying are lost when you roll back.
 - On macOS or Linux, copy the keys from `electric_graphite.json` into your own `settings.json` by hand.
 - The rounded look is injected CSS. It targets standard VS Code element names, so an Antigravity update may change or break parts of it.
-- The apply script keeps one backup (`settings.json.bak-before-graphite`) and does not overwrite it while the theme is on.
+- The apply script keeps one backup per IDE (`settings.json.bak-before-graphite`) and does not overwrite it while the theme is on.
 - Applying the theme also changes your default Windows terminal profile and editor font, line height and minimap. Edit `electric_graphite.json` before applying if you want to keep yours.
 - To avoid double activation, it turns off the Python extension's terminal auto-activation (`python.terminal.activateEnvironment` and `python-envs.terminal.autoActivationType`). It also turns off terminal sticky scroll, shell integration and persistent terminal sessions.
 - The terminal prompt moves the cursor up one row before each prompt, so command output sits directly under the command. If you want the usual blank line between commands back, delete the `$E[A` part of the `PROMPT` values in `electric_graphite.json`.
