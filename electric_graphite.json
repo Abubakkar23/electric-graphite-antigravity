@@ -240,5 +240,6 @@
     "terminal.integrated.enablePersistentSessions": false,
     "terminal.integrated.shellIntegration.enabled": false,
     "python-envs.terminal.autoActivationType": "off",
-    "python-envs.terminal.showActivateButton": false
+    "python-envs.terminal.showActivateButton": false,
+    "workbench.iconTheme": "material-icon-theme"
 }

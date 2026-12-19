@@ -16,12 +16,16 @@ A calm, modern dark theme for the Antigravity IDE and VS Code: charcoal panels, 
 ## Install (Windows)
 1. Download or clone this repository.
 2. Double-click `Theme.bat`. Choose your IDE (**1** Antigravity IDE, **2** VS Code), then **1** to apply.
-   It backs up your current settings, installs the Custom UI Style extension and applies the theme.
-3. In the IDE press `Ctrl+Shift+P`, run **Custom UI Style: Reload** and accept the restart.
+   It backs up your settings, installs what the look needs and applies the theme.
+3. **Do not skip this:** in the IDE press `Ctrl+Shift+P`, run **Custom UI Style: Reload** and accept the restart. The rounded tabs, activity bar and explorer do not appear without it.
    The IDE may show a "corrupt installation" notice afterwards. That is expected with this extension; choose "Don't show again".
-4. Optional: install the [JetBrains Mono](https://www.jetbrains.com/lp/mono/) font and restart the IDE.
+4. Close the IDE completely and open it again so it picks up the new font, then open a new terminal.
 
 Requires Python 3 on your PATH.
+
+## What gets installed
+Only what the look needs: the [Custom UI Style](https://open-vsx.org/extension/subframe7536/custom-ui-style) and Material Icon Theme extensions, and the JetBrains Mono font. Anything you already have is left as it is, and no other extensions are added.
+Rolling back restores your settings. It does not uninstall the extensions or the font.
 
 ## Undo
 Double-click `Theme.bat`, choose the same IDE, then **2** to roll back. It restores the settings you had before applying.
