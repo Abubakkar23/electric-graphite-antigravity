@@ -157,6 +157,9 @@ def apply(ide):
     print(f"Done. Last step in {ide['name']} (first time, or after an IDE update):")
     print('  Ctrl+Shift+P  >  "Custom UI Style: Reload"  >  accept the restart.')
     print('  If a "corrupt installation" notice appears, choose "Don\'t show again".')
+    print()
+    print("If the file icons did not change: Ctrl+Shift+P  >  'Preferences: File Icon Theme'")
+    print('  >  "Material Icon Theme".')
 
 
 def rollback(ide):

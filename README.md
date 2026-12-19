@@ -58,6 +58,8 @@ Only what the look needs:
 
 Anything you already have is left as it is.
 
+**File icons did not change?** Press `Ctrl+Shift+P`, run **Preferences: File Icon Theme** and pick **Material Icon Theme**.
+
 ## Undo
 
 Run `Theme.bat`, choose the same IDE, then **2** to roll back. It restores the settings you had before applying.
